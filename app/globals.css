@@ -1079,8 +1079,8 @@ a:focus-visible,button:focus-visible {
   outline-offset: -3px;
 }
 
-.announcement:hover .announcement-track,
-.announcement:focus-within .announcement-track {
+.announcement-viewport:hover .announcement-track,
+.announcement-viewport:focus-within .announcement-track {
   @apply [animation-play-state:paused];
 }
 

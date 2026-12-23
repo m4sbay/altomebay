@@ -1,0 +1,186 @@
+[
+  {
+    "client": 305,
+    "page": "landing",
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "client": 375,
+    "page": "landing",
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "client": 753,
+    "page": "landing",
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "page": "landing",
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "actions": [
+      {
+        "text": "Catat Pemasukan",
+        "y": 396.78125
+      },
+      {
+        "text": "Catat Pengeluaran",
+        "y": 448.78125
+      }
+    ],
+    "client": 305,
+    "count": 2,
+    "page": "dashboard-fixture",
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "actions": [
+      {
+        "text": "Catat Pemasukan",
+        "y": 308.78125
+      },
+      {
+        "text": "Catat Pengeluaran",
+        "y": 360.78125
+      }
+    ],
+    "client": 375,
+    "count": 2,
+    "page": "dashboard-fixture",
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "actions": [
+      {
+        "text": "Catat Pemasukan",
+        "y": 262.59375
+      },
+      {
+        "text": "Catat Pengeluaran",
+        "y": 262.59375
+      }
+    ],
+    "client": 753,
+    "count": 2,
+    "page": "dashboard-fixture",
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "text": "Catat Pemasukan",
+        "y": 141
+      },
+      {
+        "text": "Catat Pengeluaran",
+        "y": 141
+      }
+    ],
+    "client": 1425,
+    "count": 2,
+    "page": "dashboard-fixture",
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "page": "production-landing",
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "client": 375,
+    "page": "production-landing",
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "client": 753,
+    "page": "production-landing",
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "page": "production-landing",
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "headings": [
+      {
+        "font": "20px",
+        "text": "Impor daftar harga"
+      },
+      {
+        "font": "16px",
+        "text": "Impor terakhir pada sesi ini"
+      }
+    ],
+    "inputFont": "16px",
+    "page": "price-import-fixture",
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "client": 375,
+    "headings": [
+      {
+        "font": "20px",
+        "text": "Impor daftar harga"
+      },
+      {
+        "font": "16px",
+        "text": "Impor terakhir pada sesi ini"
+      }
+    ],
+    "inputFont": "16px",
+    "page": "price-import-fixture",
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "client": 768,
+    "headings": [
+      {
+        "font": "20px",
+        "text": "Impor daftar harga"
+      },
+      {
+        "font": "16px",
+        "text": "Impor terakhir pada sesi ini"
+      }
+    ],
+    "inputFont": "14px",
+    "page": "price-import-fixture",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "client": 1440,
+    "headings": [
+      {
+        "font": "20px",
+        "text": "Impor daftar harga"
+      },
+      {
+        "font": "16px",
+        "text": "Impor terakhir pada sesi ini"
+      }
+    ],
+    "inputFont": "14px",
+    "page": "price-import-fixture",
+    "scroll": 1440,
+    "width": 1440
+  }
+]

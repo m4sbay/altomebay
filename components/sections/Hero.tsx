@@ -27,7 +27,7 @@ export function Hero() {
           <Button variant="secondary" href={buildWhatsAppLink()} external icon="whatsapp">Hubungi toko</Button>
         </div>
       </div>
-      <div className="hero-gallery relative [z-index:1] [margin-top:clamp(2.5rem,_5vw,_4rem)] [padding-block:.5rem_1rem]" role="region" aria-label="Galeri ilustrasi kebutuhan sehari-hari. Arahkan penunjuk atau fokus untuk menjeda." tabIndex={0}>
+      <div className="hero-gallery relative z-1 mt-[clamp(2.5rem,5vw,4rem)] [padding-block:.5rem_1rem]" role="region" aria-label="Galeri ilustrasi kebutuhan sehari-hari" tabIndex={0}>
         <div className="hero-gallery-track flex w-max">
           {[false, true].map((duplicate) => (
             <ul className="hero-gallery-group [flex:0_0_auto] [gap:var(--hero-gallery-gap)] m-0 [padding:0_var(--hero-gallery-gap)_0_0] list-none" key={String(duplicate)} aria-hidden={duplicate || undefined}>

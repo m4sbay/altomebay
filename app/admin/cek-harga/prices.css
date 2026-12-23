@@ -1,0 +1,49 @@
+@reference "../../globals.css";
+.price-status { @apply flex items-start justify-between gap-3 my-6 text-sm text-ink-soft; }
+.price-status strong { @apply text-ink; }
+.price-status p { @apply mt-1; overflow-wrap:anywhere; }
+.price-search-panel { @apply mb-5; }
+.price-search-controls { @apply flex flex-wrap gap-2 mt-2; }
+.price-search-controls input { flex:1 1 16rem; min-width:0; }
+.price-meta,.price-code { @apply text-sm text-ink-soft; overflow-wrap:anywhere; }
+.price-code { @apply block; }
+.price-scanner-note { @apply flex items-start gap-2 mt-4; }
+.price-scanner-note svg { @apply shrink-0; }
+.price-results-status { @apply text-sm text-ink-soft my-4; min-height:1.5rem; }
+.price-grid { @apply grid gap-5 md:grid-cols-2 xl:grid-cols-3; }
+.price-card { @apply flex flex-col gap-4 min-w-0; }
+.price-card h2 { @apply text-lg font-bold mt-1; overflow-wrap:anywhere; }
+.price-card label { @apply block; }
+.price-card .app-select { @apply mt-2 w-full; }
+.price-value { @apply font-bold text-brand tabular-nums; font-size:clamp(1.5rem,3vw,2rem); overflow-wrap:anywhere; }
+.price-value span { @apply text-sm font-medium text-ink-soft; }
+.price-unset { @apply text-lg; }
+.price-card > .action { @apply self-start mt-auto; }
+.price-source-note { @apply block mt-1; }
+.price-cost { @apply border-t border-border pt-3 text-sm; }
+.price-cost > p+p { @apply mt-2 text-ink-soft; }
+.price-text-action { @apply underline min-h-touch; }
+.price-pagination { @apply flex flex-wrap justify-center items-center gap-4 mt-7; }
+.price-import { @apply mb-6; }
+.price-import-options { @apply grid gap-4 sm:grid-cols-2; }
+.price-mapping { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3 border-t border-border pt-4; }
+.price-mapping legend { @apply text-sm font-bold mb-3; }
+.price-mapping .app-select { @apply mt-2; }
+.price-import-review { @apply grid gap-4 mt-6 border-t border-border pt-6; }
+.price-import-review ul { @apply list-disc pl-5 text-sm; }
+.price-import-review details { @apply border border-border rounded-control p-3 text-sm; }
+.price-import-review summary { @apply min-h-touch flex items-center cursor-pointer font-semibold; }
+.price-warning-list { @apply space-y-2 mt-3; max-height:16rem; overflow:auto; }
+.price-preview-scroll { @apply overflow-auto border border-border rounded-control; max-width:100%; }
+.price-preview-table { @apply w-full text-sm border-collapse; min-width:42rem; }
+.price-preview-table th,.price-preview-table td { @apply px-3 py-3 text-left border-b border-border; }
+.price-preview-table th { @apply bg-base-soft font-semibold; }
+.price-preview-table td:nth-last-child(-n+2) { @apply tabular-nums whitespace-nowrap; }
+.price-review-check { @apply flex items-center gap-3 min-h-touch; }
+.price-review-check input { width:1.25rem; height:1.25rem; flex-shrink:0; accent-color:var(--color-brand); }
+.price-import-actions { @apply flex flex-wrap gap-2; }
+.price-import-history { @apply mt-6 border-t border-border pt-5 text-sm; }
+.price-import-history li { @apply flex flex-wrap justify-between gap-2 py-3 border-b border-border; overflow-wrap:anywhere; }
+
+.price-import h3 { @apply font-semibold; font-size:1rem; line-height:1.5; }
+.price-import-history .action { @apply mt-3; }

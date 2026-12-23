@@ -1,10 +1,10 @@
 import { PGlite } from '@electric-sql/pglite';
-import { migrationSql, applyMigrations } from '../../scripts/database/migrations.mjs';
+import { migrations, applyMigrations } from '../../scripts/database/migrations.mjs';
 import { normalizeRows, safeDatabaseError } from '../../lib/admin/postgres.mjs';
 export async function testDatabase() {
  const engine=new PGlite();
  const raw={async query(sql,values){
-  if(sql===migrationSql){await engine.exec(sql);return {rows:[],rowCount:null};}
+  if(migrations.some(migration=>migration.sql===sql)){await engine.exec(sql);return {rows:[],rowCount:null};}
   const result=await engine.query(sql,values);return {...result,rowCount:result.affectedRows??null};
  }};
  await applyMigrations(raw);

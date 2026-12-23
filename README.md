@@ -40,3 +40,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 The admin now requires server-only `DATABASE_URL` for managed PostgreSQL/Neon; there is no runtime SQLite filesystem fallback. Keep the existing `ADMIN_PASSWORD_HASH`. Follow [the step-by-step Neon/Vercel migration guide](docs/neon-vercel-migration.md) before deploying the admin. Schema/import commands are explicit, not part of the build. Local SQLite and its backups remain migration sources and must not be deleted.
 
 Production cutover is not yet verified: Neon setup, environment configuration and persistence across a Vercel redeploy still need to be completed. Run `npm test`, `npx tsc --noEmit`, `npm run lint`, and `npm run build` for local validation.
+
+## Admin price lookup
+
+`/admin/cek-harga` adds private barcode/name search, per-product unit selection and `.xlsx` price/cost imports with a preview before applying. It uses only the main DAFTAR HARGA sheet for reference prices. See [usage, migration and verification](docs/admin-price-check.md) and the [PRD](docs/prd-admin-price-check.md). Apply migration 002 explicitly before releasing this feature; it has been tested on a separate Neon branch and is not yet deployed to production.

@@ -5,6 +5,9 @@
  min-height:var(--touch-target);
  transition:border-color var(--duration-ui),background-color var(--duration-ui);
 }
+@media(max-width:639px) {
+ .app-control { font-size:1rem; }
+}
 .app-control::placeholder,.app-select[data-placeholder] { @apply text-ink-soft; }
 .app-control:hover:not(:disabled):not(:focus) { border-color:var(--color-brand-muted); }
 .app-control:focus,.app-control[data-state=open] { border-color:var(--color-brand); }

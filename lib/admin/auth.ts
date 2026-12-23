@@ -14,6 +14,10 @@ export async function authenticated(){
  return !!(await db().query('SELECT token FROM sessions WHERE token=$1 AND expires>$2 AND credential=$3',[hash(token),Date.now(),hash(credential())])).rows.length;
 }
 export async function requireAdmin(){if(!(await authenticated()))throw Error('Sesi berakhir. Silakan masuk kembali.');}
+export async function adminSessionKey(){
+ if(!(await authenticated()))return null;
+ return hash((await cookies()).get(cookieName)!.value);
+}
 export async function signIn(password:string){
  if(!configured())return 'Admin belum dikonfigurasi. Hubungi pengelola server.';
  const [salt,expected]=credential().split(':');

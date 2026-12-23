@@ -98,7 +98,12 @@
 .admin-shell .action,.admin-dialog .action { min-height:var(--touch-target); background-image:none; }
 .admin-shell button:focus-visible,.admin-dialog button:focus-visible { outline:1px solid var(--color-brand); outline-offset:2px; }
 .admin-header-nav { @apply ml-auto flex items-center gap-6 text-sm font-medium; }
-.admin-header-nav > a { @apply text-brand; }
+.admin-header-nav > a { @apply text-brand flex items-center min-h-touch; }
+.admin-header-nav > a[aria-current=page] { @apply underline underline-offset-4; }
+@media(max-width:640px){
+ .admin-header {flex-wrap:wrap;}
+ .admin-header-nav {width:100%;margin-left:0;justify-content:space-between;gap:.5rem;flex-wrap:wrap;}
+}
 .admin-heading { @apply flex-wrap; }
 .admin-heading-actions,.admin-quick-actions { @apply flex flex-wrap gap-2; }
 .admin-period { @apply flex flex-wrap justify-between items-center gap-4 mt-8; }
@@ -142,8 +147,8 @@
 @media(max-width:639px) {
  .admin-header {gap:.5rem;}
  .admin-header-nav {gap:.5rem;}
- .admin-header-nav > a {display:none;}
- .admin-heading-actions {display:none;}
+ .admin-heading-actions {width:100%;}
+ .admin-heading-actions .action {flex:1 1 12rem;}
  .admin-period,.admin-period .admin-date-trigger {width:100%;}
  .admin-presets {width:100%;}
  .admin-presets button {flex:1;padding-inline:.25rem;font-size:.75rem;}
@@ -168,6 +173,7 @@
 
 /* Expense entry v2.1 */
 .admin-dialog-wide { width:min(46rem,calc(100% - 2rem)); }
+.admin-dialog { overscroll-behavior:contain; }
 .expense-items { @apply grid gap-5; }
 .expense-item { @apply border border-border rounded-control p-4 min-w-0; }
 .expense-item legend { @apply px-2 text-sm font-semibold; }
